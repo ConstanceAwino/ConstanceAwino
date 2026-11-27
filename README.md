@@ -1,7 +1,7 @@
 Hi 👋 My name is Constance
 ==========================
 
-Aspiring Data Analyst
+Aspiring Analyst
 ---------------------
 
 I recently completed an intensive 12 week Data Skills Bootcamp, and I'm excited to share why I'm so passionate about data. In my previous role as a Desktop Support Engineer, I learned the value of problem-solving and attention to detail. Now, equipped with skills in Microsoft Excel, Tableau, SQL, Python, PowerBI and more, I'm ready to dive deep into the world of data analysis. What sets me apart is my ability to not only crunch numbers but also communicate insights effectively. I've learned to tell compelling stories with data, making complex information accessible to everyone.
